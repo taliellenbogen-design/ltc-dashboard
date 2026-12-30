@@ -2,16 +2,16 @@ import type { AppData } from './types'
 
 const SEED: AppData = {
   contracts: [
-    { id: 'c1', customer: 'Sample Client 1', hasLTC: true,  endDate: '2026-12-31', tcv: 15 },
-    { id: 'c2', customer: 'Sample Client 2', hasLTC: true,  endDate: '2026-09-30', tcv: 8  },
+    { id: 'c1', customer: 'Sample Client 1', hasLTC: true,  endDate: '2028-06-30', tcv: 15 },
+    { id: 'c2', customer: 'Sample Client 2', hasLTC: true,  endDate: '2028-01-31', tcv: 8  },
     { id: 'c3', customer: 'Sample Client 3', hasLTC: false, endDate: '',           tcv: 5  },
-    { id: 'c4', customer: 'Sample Client 4', hasLTC: true,  endDate: '2026-10-31', tcv: 20 },
-    { id: 'c5', customer: 'Sample Client 5', hasLTC: true,  endDate: '2026-11-15', tcv: 11 },
+    { id: 'c4', customer: 'Sample Client 4', hasLTC: true,  endDate: '2028-03-31', tcv: 20 },
+    { id: 'c5', customer: 'Sample Client 5', hasLTC: true,  endDate: '2028-05-15', tcv: 11 },
   ],
   reminders: [
-    { id: 'r1', date: '2026-09-15', text: 'Follow up with Sample Client 2 on renewal terms', done: false },
-    { id: 'r2', date: '2026-10-01', text: 'Send updated contract to Sample Client 4',         done: false },
-    { id: 'r3', date: '2026-11-01', text: 'Schedule QBR with Sample Client 1',                done: false },
+    { id: 'r1', date: '2027-12-31', text: 'Follow up with Sample Client 2 on renewal terms', done: false },
+    { id: 'r2', date: '2028-02-29', text: 'Send updated contract to Sample Client 4',         done: false },
+    { id: 'r3', date: '2028-05-01', text: 'Schedule QBR with Sample Client 1',                done: false },
   ],
   actionItems: [
     { id: 'a1', text: 'Prepare renewal proposal for top accounts', priority: 'high',   done: false },
